@@ -4,8 +4,9 @@
 
 - [x] 检查当前源码、待推送历史、Git 身份、构建产物、截图和媒体元数据。
 - [x] README 标明独立在线 Demo 的实际状态，并使用相对路径引用八张已审核截图。
-- [ ] 确认待公开的分支和 `v2.9.2` 标签指向已审计的提交。检查 GitHub Release、Actions 日志和所有可下载附件。
-- [ ] 确认持续集成的远端运行通过，并保存运行地址。
+- [x] 核对 `v2.9.2` 注释标签所指提交，确认 Private 仓库中的 Release 已发布。 [GitHub Release](https://github.com/UQSSM/luna-portfolio-showcase/releases/tag/v2.9.2)
+- [x] 确认发布提交的远端 CI 通过并保存运行地址。 [GitHub Actions](https://github.com/UQSSM/luna-portfolio-showcase/actions/runs/48967258903)
+- [ ] 公开前复查仓库最新提交、Release 附件及公开可见的运行日志。
 - [ ] 发布人确认素材使用许可和署名。核对 CC0 录音、城市照片、生成素材和截图的来源，保留软件、字体和图标的许可证。 [素材授权登记](ASSET_LICENSES.md)
 
 ## 公开访客 Demo

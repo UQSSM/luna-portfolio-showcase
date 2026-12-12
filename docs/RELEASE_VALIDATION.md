@@ -10,7 +10,7 @@
 | Playwright | 本地 Chromium 版 Edge 通过 76/76，包含原基线 75 项与新增的访客构建数据库隔离回归测试。 |
 | Vite 生产构建 | 普通构建及 `portfolio-demo` 访客构建成功。 |
 | Demo 构建隔离 | 用合成 URL 验证访客构建忽略继承地址、可选云端构建拒绝空配置和受保护 ID、有效配置只打包独立 Demo 地址。 |
-| GitHub Actions | 以最终报告中记录的远端流水线为准。 |
+| GitHub Actions | 发布提交的 `validate` Job 完成并成功。Chromium 76/76，生产访客构建成功。 [远端运行记录](https://github.com/UQSSM/luna-portfolio-showcase/actions/runs/48967258903) |
 
 本机默认 Node.js 26.14.0 下 Vitest 的浏览器存储相关测试失败。使用项目固定的 Node.js 24.22.3 复验全部通过。CI 从 `.node-version` 获取同一版本。
 

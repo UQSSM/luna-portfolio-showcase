@@ -14,14 +14,14 @@ The standalone public demo is awaiting deployment. Run Luna locally and choose *
 
 ## 核心功能 / Features
 
-| 功能 | What you can do |
+| 功能 | Features |
 | --- | --- |
-| 放松与睡眠定时 | Follow a breathing exercise and set a sleep timer with a configurable fade-out. |
-| 多轨混音与环境录音 | Layer up to four sounds with independent volume and mute. The library combines synthesized soundscapes and 11 credited environmental recordings. |
-| 睡眠日志与数据洞察 | Log or edit past check-ins and review separate sleep-quality and focus trends. |
-| 访客模式与可选同步 | Keep records on-device, export a JSON backup, or use email-code sign-in, cross-device sync and account deletion on a cloud-enabled build. |
-| PWA 与移动布局 | Install in a compatible browser and reopen cached pages, local records and cached recordings offline. |
-| 多语言、天气与城市背景 | Switch among eight languages and personalize the appearance with local time, optional weather and credited city images. |
+| 跟随呼吸节奏放松，设置睡眠定时和淡出。 | Follow a breathing exercise and set a sleep timer with a configurable fade-out. |
+| 混合最多四轨，独立控制音量和静音。声音库包括合成声景和 11 段真实环境录音。 | Layer up to four synthesized or recorded sounds with independent volume and mute. |
+| 补记或编辑日志，分别回顾睡眠质量与专注趋势。 | Log or edit past check-ins and review separate sleep-quality and focus trends. |
+| 访客记录保存在设备上并支持 JSON 备份。配置云端后可通过邮箱验证码登录、跨设备同步和删除账号。 | Keep records on-device, export a JSON backup, or use email-code sign-in, cross-device sync and account deletion on a cloud-enabled build. |
+| 在兼容浏览器安装 PWA，离线打开已缓存的页面、记录和录音。 | Install in a compatible browser and reopen cached pages, local records and cached recordings offline. |
+| 支持八种语言。背景可随本地时间或天气变化，并展示附有来源的城市照片。 | Switch among eight languages and personalize the appearance with local time, optional weather and credited city images. |
 
 ## 产品截图 / Screenshots
 
