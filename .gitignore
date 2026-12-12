@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Unprocessed environmental audio originals
+/audio-source-originals/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local Dexie Cloud management configuration and credentials
+dexie-cloud.json
+*.key
+*.pem
+*.p12
+*.pfx
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+playwright-report/
+test-results/
+playwright/.auth/
+.auth/
+blob-report/
+storage-state*.json
+storageState*.json
+.browser-profile/
+
+# Local databases and user data
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+*.ldb
+*.idb
+/backups/
+/exports/
+luna-backup*.json

@@ -1,0 +1,88 @@
+.sounds-page {
+  display: grid;
+  gap: clamp(1.4rem, 2.7vw, 2rem);
+  padding-bottom: 1.5rem;
+}
+
+.sounds-hero {
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(12rem, 19vw, 14.5rem);
+  margin: 0;
+  padding: clamp(1.4rem, 3.25vw, 2.35rem);
+  border: 1px solid var(--line, #35405c);
+  border-radius: clamp(1.1rem, 3vw, 1.55rem);
+  overflow: hidden;
+  background: #26344e;
+  position: relative;
+}
+
+.sounds-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #121b32 2%, #141d32ed 25%, #1a21376b 68%, #25275d10),
+    var(--sound-image) center 53% / cover,
+    radial-gradient(ellipse at 82% 24%, #6e7498, #2b3d61 58%, #171f36);
+}
+
+.sounds-hero__content {
+  width: 100%;
+  min-width: 0;
+}
+
+.sounds-hero__row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sounds-hero__row .button { flex: none; white-space: nowrap; }
+.sounds-hero__browse-short { display: none; }
+
+.sounds-hero__content h1 {
+  color: #f6f7fb;
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(1.75rem, 4vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.035em;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.sounds-hero__content > p {
+  color: #e2e4f3;
+  margin: .8rem 0 0;
+  max-width: 26rem;
+  line-height: 1.55;
+}
+
+
+.sounds-page > * { min-width: 0; }
+
+@media (max-width: 650px) {
+  .sounds-hero { padding-inline: clamp(14px, 4vw, 24px); }
+  .sounds-hero__content h1 { font-size: clamp(1rem, 4.5vw, 1.75rem); }
+  .sounds-hero__row .button { padding-inline: 8px; font-size: .78rem; }
+  .sounds-hero__browse-wide { display: none; }
+  .sounds-hero__browse-short { display: inline; }
+}
+
+.sounds-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(240px, 1fr);
+  align-items: start;
+  gap: clamp(10px, 2vw, 18px);
+}
+
+@media (max-width: 900px) {
+  .sounds-workspace { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .sounds-hero::before {
+    background:
+      linear-gradient(90deg, #141d32f2 2%, #172036bb 52%, #161b333f),
+      var(--sound-image) 56% center / cover,
+      radial-gradient(ellipse at 82% 24%, #6e7498, #2b3d61 58%, #171f36);
+  }
+}

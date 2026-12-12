@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Luna 2.9.2",
+  "short_name": "Luna",
+  "description": "助你放松、记录睡眠与专注的离线应用。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10172b",
+  "theme_color": "#10172b",
+  "categories": ["health", "lifestyle"],
+  "icons": [
+    { "src": "icons/luna-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icons/luna-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icons/luna-maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#10172b" />
+    <script>
+      try {
+        var lunaTheme = localStorage.getItem('luna.theme')
+        var lunaLight = lunaTheme === 'light' ||
+          (lunaTheme === 'system' && !matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = lunaLight ? 'light' : 'dark'
+        document.querySelector('meta[name="theme-color"]').content = lunaLight ? '#f4f0f8' : '#10172b'
+      } catch {}
+    </script>
+    <meta name="description" content="用舒缓的声音和呼吸练习结束今天，在私人空间记录睡眠与专注。" />
+    <meta name="apple-mobile-web-app-title" content="Luna" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="icon" href="%BASE_URL%moon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icons/luna-apple-180.png" />
+    <title>Luna 2.9.2 · 今晚放松，明天轻松出发</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

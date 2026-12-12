@@ -1,0 +1,134 @@
+.mini-player {
+  position: fixed;
+  z-index: 12;
+  inset-inline-start: max(calc(var(--sidebar-width, 231px) + var(--page-pad, 24px)), calc((100% + var(--sidebar-width, 231px) - 1040px) / 2));
+  inset-inline-end: max(var(--page-pad, 24px), calc((100% - var(--sidebar-width, 231px) - 1040px) / 2));
+  inset-block-end: max(14px, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid color-mix(in srgb, var(--line), var(--accent) 24%);
+  border-radius: 18px;
+  color: var(--text);
+  background: var(--raised-overlay, var(--surface-raised));
+  box-shadow: 0 12px 36px var(--shadow, #0910294c);
+}
+
+.mini-player__track {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  gap: 8px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 2px 5px 2px 2px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: inherit;
+  background: none;
+  text-align: start;
+  cursor: pointer;
+}
+
+.mini-player__track:hover,
+.mini-player__track:focus-visible {
+  border-color: var(--line);
+  background: var(--surface);
+}
+
+.mini-player__track:active {
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+
+.mini-player__glyph {
+  width: 38px;
+  height: 38px;
+}
+
+.mini-player__glyph[data-playing='true'] {
+  border-color: color-mix(in srgb, var(--accent) 48%, var(--line));
+}
+
+.mini-player__text {
+  display: grid;
+  flex: 1;
+  gap: 3px;
+  min-width: 0;
+  line-height: 1.18;
+}
+
+.mini-player__text strong,
+.mini-player__text span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mini-player__text strong {
+  font-size: .94rem;
+}
+
+.mini-player__text span {
+  color: var(--muted);
+  font-size: .72rem;
+}
+
+.mini-player__expand {
+  flex: 0 0 auto;
+  color: var(--accent);
+}
+
+.mini-player .mix-transport {
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+}
+
+.mini-player__desktop-volume {
+  flex: 0 1 155px;
+  min-width: 92px;
+}
+
+.mini-player__timer:has(.mini-player__clock) {
+  width: auto;
+  min-width: 44px;
+  padding-inline: 7px;
+}
+
+.mini-player__clock {
+  font-size: .72rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .mini-player {
+    inset-inline-start: max(8px, env(safe-area-inset-left));
+    inset-inline-end: max(8px, env(safe-area-inset-right));
+    inset-block-end: calc(var(--mobile-nav-height, 64px + env(safe-area-inset-bottom)) + 7px);
+    gap: 5px;
+    padding: 6px 7px;
+    border-radius: 15px;
+  }
+
+  .mini-player__desktop-volume,
+  .mini-player .mix-stop {
+    display: none;
+  }
+
+  .mini-player__glyph {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+  }
+
+  .mini-player__glyph svg {
+    width: 16px;
+  }
+
+  .mini-player__track {
+    gap: 6px;
+  }
+}

@@ -1,0 +1,27 @@
+import { defineMessages } from '..'
+
+export const shell = defineMessages({
+  home: { 'zh-CN': '首页', en: 'Home', ja: 'ホーム', ko: '홈', 'zh-TW': '首頁', es: 'Inicio', fr: 'Accueil', de: 'Start' },
+  relax: { 'zh-CN': '放松', en: 'Relax', ja: 'リラックス', ko: '휴식', 'zh-TW': '放鬆', es: 'Relajación', fr: 'Détente', de: 'Entspannen' },
+  sounds: { 'zh-CN': '声音', en: 'Sounds', ja: 'サウンド', ko: '사운드', 'zh-TW': '聲音', es: 'Sonidos', fr: 'Sons', de: 'Klänge' },
+  journal: { 'zh-CN': '日志', en: 'Journal', ja: 'ジャーナル', ko: '일지', 'zh-TW': '日誌', es: 'Diario', fr: 'Journal', de: 'Tagebuch' },
+  insights: { 'zh-CN': '洞察', en: 'Insights', ja: '振り返り', ko: '인사이트', 'zh-TW': '洞察', es: 'Tendencias', fr: 'Tendances', de: 'Trends' },
+  settings: { 'zh-CN': '设置', en: 'Settings', ja: '設定', ko: '설정', 'zh-TW': '設定', es: 'Ajustes', fr: 'Réglages', de: 'Einstellungen' },
+  privacy: { 'zh-CN': '隐私', en: 'Privacy', ja: 'プライバシー', ko: '개인정보', 'zh-TW': '隱私', es: 'Privacidad', fr: 'Confidentialité', de: 'Datenschutz' },
+  language: { 'zh-CN': '界面语言', en: 'Language', ja: '表示言語', ko: '표시 언어', 'zh-TW': '介面語言', es: 'Idioma', fr: 'Langue', de: 'Sprache' },
+  brand: { 'zh-CN': '睡眠与身心健康', en: 'Sleep & wellbeing', ja: '睡眠とウェルビーイング', ko: '수면과 웰빙', 'zh-TW': '睡眠與身心健康', es: 'Sueño y bienestar', fr: 'Sommeil et bien-être', de: 'Schlaf & Wohlbefinden' },
+  brandHome: { 'zh-CN': 'Luna 首页', en: 'Luna home', ja: 'Luna ホーム', ko: 'Luna 홈', 'zh-TW': 'Luna 首頁', es: 'Inicio de Luna', fr: 'Accueil de Luna', de: 'Luna-Startseite' },
+  mainNav: { 'zh-CN': '主导航', en: 'Main navigation', ja: 'メインナビゲーション', ko: '기본 탐색', 'zh-TW': '主選單', es: 'Navegación principal', fr: 'Navigation principale', de: 'Hauptnavigation' },
+  mobileNav: { 'zh-CN': '手机导航', en: 'Mobile navigation', ja: 'モバイルナビゲーション', ko: '모바일 탐색', 'zh-TW': '手機選單', es: 'Navegación móvil', fr: 'Navigation mobile', de: 'Mobile Navigation' },
+  preferences: { 'zh-CN': '偏好设置', en: 'Preferences', ja: '環境設定', ko: '환경설정', 'zh-TW': '偏好設定', es: 'Preferencias', fr: 'Préférences', de: 'Einstellungen und Datenschutz' },
+  onDevice: { 'zh-CN': '数据保存在本机', en: 'Stored on this device', ja: 'この端末に保存', ko: '이 기기에 저장됨', 'zh-TW': '資料儲存在本機', es: 'Guardado en este dispositivo', fr: 'Stocké sur cet appareil', de: 'Auf diesem Gerät gespeichert' },
+  demo: { 'zh-CN': '演示模式', en: 'DEMO MODE', ja: 'デモモード', ko: '데모 모드', 'zh-TW': '示範模式', es: 'MODO DE PRUEBA', fr: 'MODE DÉMO', de: 'DEMOMODUS' },
+  demoDetails: { 'zh-CN': '正在查看 14 天的示例记录。', en: 'You’re viewing 14 days of sample records.', ja: '14日分のサンプル記録を表示しています。', ko: '14일 치 예시 기록을 보고 있어요.', 'zh-TW': '正在查看 14 天的示範紀錄。', es: 'Estás viendo 14 días de registros de ejemplo.', fr: 'Vous consultez 14 jours de données d’exemple.', de: 'Du siehst Beispieldaten für 14 Tage.' },
+  exitDemo: { 'zh-CN': '退出演示', en: 'Exit Demo', ja: 'デモを終了', ko: '데모 종료', 'zh-TW': '離開示範', es: 'Salir de la demo', fr: 'Quitter la démo', de: 'Demo verlassen' },
+  skip: { 'zh-CN': '跳至正文', en: 'Skip to content', ja: '本文へ移動', ko: '본문으로 건너뛰기', 'zh-TW': '跳至內容', es: 'Saltar al contenido', fr: 'Aller au contenu', de: 'Zum Inhalt springen' },
+  storageError: { 'zh-CN': 'Luna 无法访问此浏览器的存储。你仍可以试听声音和体验演示。', en: 'Luna could not open storage in this browser. You can still explore sounds and Demo Mode.', ja: 'このブラウザーの保存領域を開けませんでした。サウンドとデモモードは引き続き使えます。', ko: '이 브라우저의 저장소에 접근할 수 없어요. 사운드와 데모 모드는 이용할 수 있어요.', 'zh-TW': 'Luna 無法存取此瀏覽器的儲存空間。仍可試聽聲音和體驗示範。', es: 'Luna no pudo acceder al almacenamiento. Aún puedes explorar los sonidos y el modo de prueba.', fr: 'Luna ne peut pas accéder au stockage. Les sons et le mode démo restent disponibles.', de: 'Luna kann nicht auf den Browserspeicher zugreifen. Klänge und Demomodus bleiben verfügbar.' },
+  loading: { 'zh-CN': '正在打开页面…', en: 'Opening your space…', ja: 'ページを開いています…', ko: '페이지를 여는 중…', 'zh-TW': '正在開啟頁面…', es: 'Abriendo tu espacio…', fr: 'Ouverture de votre espace…', de: 'Seite wird geöffnet…' },
+  missing: { 'zh-CN': '找不到页面', en: 'Page not found', ja: 'ページが見つかりません', ko: '페이지를 찾을 수 없어요', 'zh-TW': '找不到頁面', es: 'Página no encontrada', fr: 'Page introuvable', de: 'Seite nicht gefunden' },
+  missingDetails: { 'zh-CN': '你可以从首页继续浏览。', en: 'Find your way from the home page.', ja: 'ホームから目的のページを探せます。', ko: '홈에서 원하는 페이지로 이동할 수 있어요.', 'zh-TW': '你可以從首頁繼續瀏覽。', es: 'Puedes seguir navegando desde el inicio.', fr: 'Vous pouvez reprendre votre navigation depuis l’accueil.', de: 'Von der Startseite aus findest du deinen Weg.' },
+  goHome: { 'zh-CN': '返回首页', en: 'Go to Home', ja: 'ホームに戻る', ko: '홈으로 돌아가기', 'zh-TW': '返回首頁', es: 'Ir al inicio', fr: 'Retour à l’accueil', de: 'Zur Startseite' },
+})

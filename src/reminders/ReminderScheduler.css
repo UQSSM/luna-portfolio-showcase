@@ -1,0 +1,57 @@
+.reminder-toast {
+  position: fixed;
+  z-index: 30;
+  top: calc(72px + env(safe-area-inset-top));
+  right: 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: min(390px, calc(100vw - 44px));
+  padding: 15px;
+  border: 1px solid var(--accent-border);
+  border-radius: 16px;
+  color: var(--text);
+  background: var(--raised-overlay);
+  box-shadow: 0 14px 38px var(--shadow);
+}
+
+.reminder-toast-icon {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+.reminder-toast-copy {
+  min-width: 0;
+}
+
+.reminder-toast-copy strong {
+  font-weight: 650;
+}
+
+.reminder-toast-copy p {
+  margin: 4px 0 7px;
+  color: var(--muted);
+  font-size: .86rem;
+  line-height: 1.5;
+}
+
+.reminder-toast-copy a {
+  color: var(--accent);
+  font-size: .84rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.reminder-toast .icon-button {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 680px) {
+  .reminder-toast {
+    top: calc(72px + env(safe-area-inset-top));
+    right: 12px;
+    left: 12px;
+    max-width: none;
+  }
+}

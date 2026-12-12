@@ -1,0 +1,25 @@
+.pwa-update {
+  position: fixed;
+  z-index: 55;
+  inset-block-start: max(5rem, calc(env(safe-area-inset-top) + 4.25rem));
+  inset-inline-end: max(1rem, env(safe-area-inset-right));
+  width: min(25rem, calc(100% - 2rem));
+  padding: 1rem;
+  border-color: #514978;
+  background: #212844;
+  box-shadow: 0 .85rem 2.5rem #070c20aa;
+}
+
+.pwa-update h2 {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin: 0 0 .4rem;
+  color: #f6f7fb;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.pwa-update svg { flex: none; color: #c8baff; }
+.pwa-update p { margin: 0 0 .6rem; color: #d6dcef; font-size: .875rem; line-height: 1.5; }
+.pwa-update__actions { display: flex; flex-wrap: wrap; gap: .4rem; }

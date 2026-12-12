@@ -1,0 +1,88 @@
+:root {
+  --field: #111b31;
+  --raised-overlay: #252b47;
+  --on-accent: #211a37;
+  --accent-fill: #c8b8ff;
+  --accent-hover: #d6caff;
+  --accent-soft: #2c2746;
+  --accent-border: #56527b;
+  --veil: rgb(5 9 21 / 67%);
+  --shadow: rgb(5 9 22 / 32%);
+  --danger-soft: #3e273e;
+  --danger-border: #724755;
+  --danger-text: #ffd7df;
+  --blue-soft: #263653;
+  --blue-ink: #b4cbf3;
+  --warm-soft: #382e43;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f0f8;
+  --sidebar: #fdfaff;
+  --surface: #fdfbff;
+  --surface-raised: #eee8f7;
+  --line: #d9cfe6;
+  --text: #27203a;
+  --muted: #574b68;
+  --accent: #604c98;
+  --accent-strong: #694d9d;
+  --warm: #835731;
+  --blue: #405d86;
+  --danger: #9b3857;
+  --field: #fcfaff;
+  --raised-overlay: #f1ebfb;
+  --on-accent: #fff;
+  --accent-fill: #6450a1;
+  --accent-hover: #513c8b;
+  --accent-soft: #ebe2fa;
+  --accent-border: #c9b7e3;
+  --veil: rgb(43 31 61 / 38%);
+  --shadow: rgb(49 29 79 / 17%);
+  --danger-soft: #fbe9ef;
+  --danger-border: #e9becd;
+  --danger-text: #85304f;
+  --blue-soft: #e6eff8;
+  --blue-ink: #375781;
+  --warm-soft: #f8ecdd;
+}
+
+.theme-select {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  color: var(--accent);
+  flex: none;
+}
+
+.theme-select select {
+  appearance: none;
+  cursor: pointer;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 8px 32px 8px 36px;
+  color: var(--text);
+  background: var(--field);
+  font-size: .85rem;
+  font-weight: 650;
+}
+.theme-select select:hover { background: var(--surface-raised); }
+.theme-select svg { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.theme-select__glyph { left: 11px; }
+.theme-select__chevron { right: 9px; }
+
+.theme-settings { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 14px; padding: 20px; }
+.theme-settings h2 { font-size: 1.15rem; font-weight: 750; }
+.theme-settings p { color: var(--muted); margin-top: 4px; font-size: .9rem; }
+
+@media (max-width: 760px) {
+  .theme-select--compact { width: 44px; height: 44px; border-radius: 10px; }
+  .theme-select--compact select { position: absolute; inset: 0; opacity: 0; padding: 0; }
+  .theme-select--compact .theme-select__glyph { left: 50%; transform: translate(-50%, -50%); }
+  .theme-select--compact .theme-select__chevron { display: none; }
+  .theme-select--compact:hover, .theme-select--compact:focus-within { background: var(--surface-raised); }
+  .theme-select--compact:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+}

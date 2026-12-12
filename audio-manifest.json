@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "recordings": [
+    {
+      "id": "gentle-rain",
+      "freesoundId": 851873,
+      "status": "ready",
+      "playback": "once",
+      "gain": 1.0,
+      "file": "audio/gentle-rain.c33e85de718411ff.mp3"
+    },
+    {
+      "id": "window-rain",
+      "freesoundId": 523405,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 1.0,
+      "file": "audio/window-rain.e9a26e7944464564.mp3"
+    },
+    {
+      "id": "flowing-river",
+      "freesoundId": 567730,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 0.923,
+      "file": "audio/flowing-river.7dbe0a0a3de6da75.mp3"
+    },
+    {
+      "id": "morning-birds",
+      "freesoundId": 745273,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 0.495,
+      "file": "audio/morning-birds.d1f53093ba79323a.mp3"
+    },
+    {
+      "id": "thunderstorm",
+      "freesoundId": 376810,
+      "status": "ready",
+      "playback": "once",
+      "gain": 0.944,
+      "file": "audio/thunderstorm.ee9d64d47ede0964.mp3"
+    },
+    {
+      "id": "fireplace",
+      "freesoundId": 800660,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 1.0,
+      "file": "audio/fireplace.a0aebcd1d96f95f3.mp3"
+    },
+    {
+      "id": "cafe-ambience",
+      "freesoundId": 403066,
+      "status": "pending",
+      "playback": "once",
+      "gain": 0.7
+    },
+    {
+      "id": "indoor-rain",
+      "freesoundId": 810879,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 1.0,
+      "file": "audio/indoor-rain.ccfa6e0b85858552.mp3"
+    },
+    {
+      "id": "ocean-waves",
+      "freesoundId": 690511,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 0.501,
+      "file": "audio/ocean-waves.ce64b3eb26edcae9.mp3"
+    },
+    {
+      "id": "mountain-wind",
+      "freesoundId": 170439,
+      "status": "ready",
+      "playback": "once",
+      "gain": 1.0,
+      "file": "audio/mountain-wind.820fe230d6680134.mp3"
+    },
+    {
+      "id": "crickets",
+      "freesoundId": 320145,
+      "status": "ready",
+      "playback": "once",
+      "gain": 1.0,
+      "file": "audio/crickets.5a28412a0d3a64f5.mp3"
+    },
+    {
+      "id": "snowfall",
+      "freesoundId": 719852,
+      "status": "ready",
+      "playback": "loop",
+      "gain": 1.0,
+      "file": "audio/snowfall.ab8b63793e15112d.mp3"
+    }
+  ]
+}

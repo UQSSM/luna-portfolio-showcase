@@ -1,0 +1,210 @@
+.privacy-page {
+  --privacy-danger-text: var(--danger);
+  --privacy-danger-soft: #ffbdc414;
+  --privacy-danger-border: #ffbdc45c;
+  --privacy-danger-fill: #ffbdc4;
+  --privacy-danger-on: #3f1722;
+}
+
+:root[data-theme='light'] .privacy-page {
+  --privacy-danger-soft: #fff1f2;
+  --privacy-danger-border: #d49aa6;
+  --privacy-danger-fill: #9c3249;
+  --privacy-danger-on: #fff;
+}
+
+.privacy-local {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: clamp(1rem, 2.15vw, 1.45rem);
+  margin-bottom: 1rem;
+}
+
+.privacy-local h2,
+.privacy-card h2 {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+
+.privacy-local p,
+.privacy-card > p {
+  max-width: 57rem;
+  margin: .48rem 0 0;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.privacy-local__icon,
+.privacy-card__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: var(--accent);
+  border: 1px solid var(--accent-border, var(--line));
+  border-radius: .9rem;
+  background: var(--accent-soft, #a99bea1a);
+}
+
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(.85rem, 2vw, 1.3rem);
+}
+
+.privacy-card {
+  min-width: 0;
+  padding: clamp(1rem, 2.15vw, 1.45rem);
+}
+
+.privacy-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.privacy-card:last-child .privacy-card__icon {
+  color: var(--privacy-danger-text);
+  border-color: var(--privacy-danger-border);
+  background: var(--privacy-danger-soft);
+}
+
+.privacy-card__header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .75rem;
+}
+
+.privacy-card > .button,
+.privacy-import-form,
+.privacy-confirm {
+  margin-top: 1.05rem;
+}
+
+.privacy-import-form {
+  display: grid;
+  justify-items: start;
+  gap: .8rem;
+  min-width: 0;
+}
+
+.privacy-file-picker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.privacy-file-picker input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.privacy-file-picker:focus-within .button {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.privacy-file-picker:has(input:disabled) {
+  opacity: .58;
+}
+
+.privacy-file-picker:has(input:disabled) input {
+  cursor: not-allowed;
+}
+
+.privacy-file-name {
+  min-width: 0;
+  color: var(--muted);
+  font-size: .83rem;
+  overflow-wrap: anywhere;
+}
+
+.privacy-demo-note {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .85rem;
+  color: var(--accent);
+  font-size: .87rem;
+}
+
+.privacy-demo-note svg {
+  flex: none;
+}
+
+.privacy-confirm {
+  max-width: 45rem;
+  padding: .9rem;
+  border: 1px solid var(--privacy-danger-border);
+  border-radius: .85rem;
+  background: var(--privacy-danger-soft);
+}
+
+.privacy-confirm p {
+  margin: 0 0 .75rem;
+  line-height: 1.45;
+}
+
+.privacy-confirm__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.privacy-page .privacy-button--outline {
+  color: var(--privacy-danger-text);
+  border-color: var(--privacy-danger-border);
+}
+
+.privacy-page .privacy-button--outline:hover:not(:disabled) {
+  border-color: var(--privacy-danger-text);
+  background: var(--privacy-danger-soft);
+}
+
+.privacy-page .privacy-button--danger {
+  color: var(--privacy-danger-on);
+  border-color: var(--privacy-danger-fill);
+  background: var(--privacy-danger-fill);
+}
+
+.privacy-page .privacy-button--danger:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--privacy-danger-fill) 90%, var(--privacy-danger-on));
+}
+
+.privacy-card > .privacy-notice,
+.privacy-notice {
+  margin: .85rem 0 0;
+  color: var(--accent);
+}
+
+.privacy-card > .privacy-notice--error,
+.privacy-notice--error {
+  color: var(--privacy-danger-text);
+}
+
+.privacy-card > .privacy-notice:empty {
+  margin: 0;
+}
+
+@media (max-width: 43rem) {
+  .privacy-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 75rem) {
+  .privacy-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  .privacy-card:last-child { grid-column: auto; }
+}
