@@ -1,67 +1,93 @@
 # Luna 2.9.2 Product Case Study
 
-[简体中文](CASE_STUDY.zh-CN.md) · [Project overview and demo](../../README.md)
+[简体中文](CASE_STUDY.zh-CN.md) · [Live demo](https://luna-portfolio-demo.pages.dev/) · [Project and screenshots](../../README.md#产品截图--screenshots)
 
-Luna is a personal web product for students and anyone building a wind-down routine. It can also be installed as a PWA. This case study covers the product decisions and implementation through release 2.9.2.
+## Project overview
 
-## From winding down to reflecting
+Luna is a cross-device web app for students and anyone building a wind-down routine. Users can play ambient sounds or follow a breathing exercise, then record a short reflection. The goal was to make it easy to start winding down and give people who choose to journal a way to revisit their self-reported sleep quality and focus.
 
-At bedtime, starting a routine should take little effort. Luna brings together a rain mix, a breathing exercise and a short reflection. Each can stand alone. Over time, the user can review what they chose to record. That product concept guided the work: make the first action easy, keep journaling optional and lightweight, and give users control over their data.
+**Timeline and role.** This case study covers versions 2.0 through 2.9.2. The standalone account-enabled demo went live on December 13, 2026. I owned the product concept, requirements analysis, priorities, interaction reviews, release coordination and manual acceptance. Codex assisted with implementation, test authoring and technical troubleshooting. [Changelog](../../CHANGELOG.md) · [Deployment and manual acceptance](../DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md)
 
-| Area | Design decision |
+## Product strategy
+
+- **Make it easy to start.** Home prioritizes the breathing exercise, recommended mixes and recent playback. Users can start with a preset or build their own soundscape.
+- **Give users a reason to return to their records.** Journaling is optional and entries can be backdated or edited. Sleep quality and focus are plotted separately, with gaps where entries are missing.
+- **Offer an account when users need sync.** Guests can start with device-local storage or try 14 days of built-in synthetic data. Email-code sign-in lets users continue recording across devices.
+
+| Phase | Iteration focus |
 | --- | --- |
-| Home | Use local time and optional weather or city imagery to set the scene. Offer a short list of suggested and recent mixes. |
-| Relax and Sounds | Let users do a breathing exercise on its own or pair it with sound. Mix up to four tracks and keep playback available across routes with a sleep timer. |
-| Journal and Insights | Support past check-ins and edits. Keep sleep quality and focus separate, with gaps visible in the trends where entries are missing. |
-| Settings and privacy | Offer device settings, guest access and optional sync. Provide explicit controls for backup, sign-out and account removal. |
+| 2.0 → 2.6 | Connected relaxation, sounds, journaling and insights, and expanded multitrack playback and local records. |
+| 2.7 → 2.8.1 | Verified recording sources, improved looping and previews, added on-demand caching and email-verified sync, and maintained saved mix compatibility. |
+| 2.9.0 → 2.9.1 | Refined guest and account workspaces, offline sync and sign-out, and corrected offline navigation caching. |
+| 2.9.2 | Refined mobile mix cards, localized city names and photo fallbacks, separated the two trends, completed self-service account deletion and delivered an isolated account-enabled demo. |
 
-## How the product evolved
+## UX/UI and core features
 
-| Stage | Product outcome |
+| Screen | Experience and design decision |
 | --- | --- |
-| 2.0 → 2.6 | Connected audio, journaling, trends and settings into a repeatable routine. Expanded multitrack playback and local records. |
-| 2.7 → 2.8.1 | Verified recording provenance and addressed loops and previews. Added offline caching and email-verified sync, and migrated saved mixes when the audio catalogue changed. |
-| 2.9.0 → 2.9.1 | Refined guest and account workspaces, offline sync and sign-out. Added city imagery and Cloudflare Pages guidance, and corrected offline navigation caching. |
-| 2.9.2 | Refined mobile mix cards, localized city names and attributed photo fallbacks, separated quality and focus trends, and completed self-service account deletion. |
+| Home and Relax | Start from a recent or recommended mix. Use the breathing guide on its own or with sound. Home uses local time or optional weather to set the scene. |
+| Sound library and mixer | Browse by category, search, preview and favorite recorded and synthesized sounds. Layer up to four tracks, adjust or mute each track, save a mix or resume a recent one. The persistent mini player keeps controls available across screens, including a sleep timer and fade-out. |
+| Sleep Journal and Insights | Log or backdate sleep quality and daytime focus, then review 7-, 14- or 30-day views. Each score has its own series, with gaps for missing dates. |
+| Settings, account and privacy | Sign in with an email code, sync, sign out or delete an account through dedicated controls. Guests can work locally and export a backup. Compatible browsers can install the PWA and reopen cached content after an online visit. |
 
-The [changelog](../../CHANGELOG.md) details the changes shipped in 2.9.2.
+Desktop uses side navigation. Mobile uses bottom navigation and safe-area spacing. The mini player is available across routes. The app supports eight interface languages, including Simplified Chinese and English, with localized dates and chart labels. The dark theme uses visual hierarchy to distinguish playback state, key actions and trends. A light theme is also available. [Product screenshots](../../README.md#产品截图--screenshots)
 
-## Architecture
+### Sound exploration
 
-```mermaid
-flowchart LR
-    UI["React / TypeScript routes"] --> L10N["Eight interface languages"]
-    UI --> STORE["Dexie / IndexedDB"]
-    STORE --> CLOUD["Optional Dexie Cloud sync"]
-    UI --> AUDIO["Web Audio engine"]
-    UI --> WEATHER["Weather and city images"]
-    STORE --> CHARTS["Recharts trends"]
-    SW["Service worker"] --> CACHE["App shell and recording caches"]
-    CACHE --> AUDIO
-```
+The sound page puts featured mixes first, followed by search, category filters and the full library. Users can preview or favorite a sound and add it as a track. The [mixer](assets/04-sound-mixer.png) lets them adjust, mute or remove tracks. This layout supports both quick playback and building a mix from scratch.
 
-Vite builds the frontend and service worker. Vitest covers calculations, persistence and component interactions. Playwright verifies browser flows. See the [architecture overview](../TECHNICAL_ARCHITECTURE.md) and [test plan](../TEST_PLAN.md).
+![Desktop sound exploration with featured mixes, search and category filters](assets/sound-exploration-desktop-top.png)
 
-| Challenge | Approach and outcome |
+![Lower desktop sound library with preview, favorite and add-track controls](assets/sound-exploration-desktop-library.png)
+
+### Guest access, email OTP and accounts
+
+The welcome screen offers guest access, a sample demo and sign-in. Guests keep records on-device. To continue across devices, users verify a one-time email code and enter an account workspace that can sync. The screenshot shows the empty email form before the code is requested.
+
+![Desktop welcome screen with guest, demo and account options](assets/account-login-welcome-desktop.png)
+
+![Desktop email OTP sign-in form with an empty email field](assets/account-email-otp-desktop.png)
+
+### Android home and PWA installation
+
+Mobile moves navigation to the bottom and stacks the home cards for a narrow screen. A compatible Android browser can offer a PWA installation prompt. The screenshot on the right shows the home page in an Android browser.
+
+| Android browser PWA installation prompt | Responsive home in an Android browser |
 | --- | --- |
-| Mix continuity across screens | Tracks, volume and previews have different lifecycles. A shared Web Audio graph retains mix state while auditioning sounds, so users can return to their mix and use the sleep timer across screens. |
-| Data ownership while offline | Sign-in and offline writes complicate the boundaries between guest and account data. Luna separates workspaces, keeps pending operations, and waits for server confirmation before clearing the deleted account's local data. |
-| Offline and mobile behavior | First-load assets and on-demand recordings have different cache requirements. Luna precaches the app shell, caches recordings as they are accessed, and applies separate policies to localized city names and photos. Mobile checks cover long city names and narrow layouts. |
+| ![Luna installation prompt on Android](assets/pwa-install-prompt-mobile.jpg) | ![Luna home and bottom navigation in an Android browser](assets/mobile-homepage-browser-view.jpg) |
 
-## Accounts, sync and offline access
+## Technical architecture
 
-Guest records stay in IndexedDB. With a Dexie Cloud database configured, sign-in uses a code sent by email and opens a separate account workspace. The sync controller reconciles account records and selected preferences with the cloud replica. Local changes can remain pending while the device is offline and resume on reconnection. Location permission, the active timer and media caches stay on the device.
+- **Frontend.** React, TypeScript, React Router, Tailwind CSS and Vite. The Web Audio API drives multitrack playback, and Recharts renders trends derived from local records.
+- **Storage and accounts.** Dexie and IndexedDB separate the guest and account workspaces. Built-in demo data lives in memory. Dexie Cloud sends the email OTP. After verification, the sync controller and cloud replica reconcile account-scoped journal entries, mixes and selected preferences, with pending offline changes queued until reconnection. Device location, the timer and media caches stay on-device.
+- **PWA and deployment.** A versioned service worker caches the app shell and caches recordings on demand. A separate Cloudflare Pages project serves the static build over HTTPS and provides a route fallback. The standalone Dexie Cloud instance is isolated from the original product. The build rejects protected database IDs and exposes the standalone database's public URL to the browser.
+- **Testing.** Vitest covers data rules, state and components. Playwright Chromium covers user flows, narrow viewports and the production PWA. CI installs locked dependencies, checks types, runs both suites and builds the guest variant.
 
-The production service worker caches the app shell on the first online load and stores recordings on demand in a bounded cache. Installation and background audio depend on the platform. The sleep timer checks its saved deadline when the app resumes.
+[Architecture](../TECHNICAL_ARCHITECTURE.md) · [Test plan](../TEST_PLAN.md)
 
-## Validation and outcomes
+## Testing and results
 
-The project includes a web app, an installable PWA, built-in demo records, versioned documentation, automated tests, real interface captures and a [demo script](DEMO_VIDEO_SCRIPT.md). The [test plan](../TEST_PLAN.md) documents the coverage for narrow layouts, demo isolation, playback continuity and offline use. The screenshots show the shipped interface, with synthetic entries in the journal and trend views. [Product screenshots](../../README.md#产品截图--screenshots)
+| Validation | Recorded result for 2.9.2 |
+| --- | --- |
+| Automation | Vitest **159/159**, Playwright **76/76**, TypeScript, `npm ci` and the production build passed. |
+| Production | Deployed the standalone account-enabled build to Cloudflare Pages Production. All seven live routes returned **HTTP 200**. |
+| Live physical-device acceptance | The project owner passed **6/6** checks covering email OTP, reading a new desktop entry on the phone, reading a new phone entry on desktop, persistence after refresh, records remaining after signing out and back in, and account deletion. |
+| Additional manual validation | The project owner confirmed that account data isolation and mobile PWA installation both passed. |
 
-The portfolio build shows the core experience with guest access and synthetic records. Earlier device acceptance covered mobile installation and cross-device account sync. [Release validation](../RELEASE_VALIDATION.md)
+The screenshots show the sound library, sign-in entry and form, Android installation prompt and browser layout. The manual acceptance record documents sync in each direction, re-login, account data isolation, account deletion and successful installation. [Release validation](../RELEASE_VALIDATION.md) · [Account deployment and manual acceptance](../DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md)
 
-## My contribution and what I learned
+## Challenges and solutions
 
-I shaped the product concept, requirements, priorities and feature plan. I reviewed interactions, investigated issues, ran acceptance checks, managed iterations and prepared the product and release documentation. Codex assisted with code implementation, testing and technical troubleshooting. I managed the product independently from requirements through release acceptance.
+| Challenge | Approach and verification |
+| --- | --- |
+| Database isolation and environment differences | Used separate development, guest-only and production account configurations. Injected the standalone database into the account build, checked protected IDs at build time and inspected the resulting database URL. |
+| Email verification and browser CORS | Used Dexie Cloud to deliver email codes and provided in-app entry, cancellation and recovery prompts. Configured exact origins in the allowlist and verified the localhost and live HTTPS paths separately. |
+| Bidirectional sync | Scoped pending changes and records to the account. Wrote synthetic entries on each device and checked the other device, then verified the resulting state after refresh, sign-out and sign-in, and deletion. |
+| PWA caching and updates | Separated the app shell from on-demand audio, versioned the shell cache and exposed update controls. Verified offline route navigation and service worker updates. |
+| Independent Cloudflare deployment | Used a separate Pages project and Direct Upload, then checked live HTTPS routes, the app entry, the service worker and static assets. |
 
-Writing acceptance criteria around transitions between screens and states paid off. For example, a useful check asks whether audio continues after navigation, whether records survive an offline restart, or which workspace appears after an account switch. Those questions made the release decision easier to ground in observed behavior.
+## Reflection and future improvements
+
+The most effective acceptance checks made state transitions observable. I checked whether sound continued after navigation, whether records survived a refresh and whose data appeared after switching accounts. These checks gave me concrete criteria for deciding when the release was ready.
+
+Future work could observe first-time users finding the mixer, journal and sign-in, improve installation guidance across mobile browsers, and extend coverage for longer offline sessions, concurrent edits and device suspension. The trends summarize self-reported entries. The results above document engineering validation and product delivery.

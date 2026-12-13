@@ -59,7 +59,9 @@ The browser sends the email sign-in request to Dexie Cloud. Test account deletio
 
 ## Deploy
 
-Create a separate Cloudflare Pages project on a fresh origin for the portfolio. Set the Node version from `.node-version`, set the build command to `npm run build -- --mode portfolio-demo`, and publish `dist/` over HTTPS. Validate the separate project's preview before enabling its public URL. This mode disables cloud accounts even if a `VITE_` database setting is inherited. The welcome screen offers a local guest workspace and a Demo with synthetic journal entries and insights.
+The live portfolio demo runs the standalone account-enabled build on Cloudflare Pages. For its deployment and physical-device acceptance record, see [the production report](DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md).
+
+For a fresh guest-only deployment, create a separate Cloudflare Pages project on a fresh origin. Set the Node version from `.node-version`, set the build command to `npm run build -- --mode portfolio-demo`, and publish `dist/` over HTTPS. Validate the separate project's preview before enabling its public URL. This mode disables cloud accounts even if a `VITE_` database setting is inherited. The welcome screen offers a local guest workspace and a Demo with synthetic journal entries and insights.
 
 Configure an `index.html` fallback for application routes such as `/journal` and `/privacy`. Serve static assets directly and let `sw.js` revalidate so Luna can detect updates.
 

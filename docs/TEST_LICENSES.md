@@ -5,7 +5,7 @@ Project-authored files in `e2e/` and `src/` are covered by the [repository MIT l
 | Test tool | Project licence |
 | --- | --- |
 | Playwright Test | [Apache-2.0](https://github.com/microsoft/playwright/blob/main/LICENSE) |
-| Vitest | [MIT](https://github.com/vitest-dev/vitest/blob/main/LICENSE.md) |
+| Vitest | [MIT](https://github.com/vitest-dev/vitest/blob/main/packages/vitest/LICENSE.md) |
 | React Testing Library, jest-dom and user-event | [MIT](https://github.com/testing-library/react-testing-library/blob/main/LICENSE) · [jest-dom](https://github.com/testing-library/jest-dom/blob/main/LICENSE) · [user-event](https://github.com/testing-library/user-event/blob/main/LICENSE) |
 | jsdom | [MIT](https://github.com/jsdom/jsdom/blob/main/LICENSE.txt) |
 | fake-indexeddb | [Apache-2.0](https://github.com/dumbmatter/fakeIndexedDB/blob/master/LICENSE) |

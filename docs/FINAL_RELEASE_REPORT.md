@@ -1,6 +1,6 @@
 # Luna 2.9.2 最终发布报告
 
-验收日期为 2026-12-12（北京时间）。
+此页记录 2026 年 12 月 12 日（北京时间）的仓库发布基线。2026 年 12 月 13 日独立账号 Demo 上线，项目方已完成正式站实机 6/6。 [当前部署与验收](DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md)
 
 ## 发布状态
 
@@ -33,9 +33,6 @@ TypeScript、Vitest 159/159、Playwright 76/76 和 Vite 生产构建已在项目
 
 本机默认 Node.js 26.14.0 曾触发 Vitest 存储兼容问题。生产构建有 Zod 注释与入口包大小警告，产物仍成功生成。
 
-## 公开前待办
+## 当前展示范围
 
-1. 项目所有者确认待公开的素材与授权，保留现有署名和许可说明。
-2. 在独立 Cloudflare Pages 项目部署访客构建，验收 HTTPS、路由、离线和云请求，再把经验证的地址写入 README。
-3. 如需在 Demo 开放账号，用 Dexie Cloud 邮箱验证创建新数据库。在独立预览用一次性账号完成 OTP、同步、数据隔离和删除验收。
-4. 人工确认适用的发布项后，项目所有者在 GitHub 的 **Settings → General → Danger Zone → Change repository visibility** 选择 **Public**，并从未登录窗口复查。 [公开检查清单](PUBLICATION_CHECKLIST.md)
+源代码与发布记录保存在 Private 仓库。对外展示使用正式 Demo、审核过的截图和作品集案例。保留素材署名和许可说明。 [展示检查清单](PUBLICATION_CHECKLIST.md)

@@ -1,71 +1,54 @@
-# Luna 作品集与求职文案
+# Luna 2.9.2 作品集文案
 
-项目介绍与公开体验状态见 [Luna README](../../README.md)。截图和证据以 [发布验收](../RELEASE_VALIDATION.md)为准。
+[正式 Demo](https://luna-portfolio-demo.pages.dev/) · [中文案例](CASE_STUDY.zh-CN.md) · [English case study](CASE_STUDY.en.md) · [中文简历要点](RESUME_BULLETS.zh-CN.md) · [视频脚本](DEMO_VIDEO_SCRIPT.md)
 
-[项目与在线体验](../../README.md) · [产品案例](CASE_STUDY.zh-CN.md) · [更新日志](../../CHANGELOG.md)
+## 作品集卡片
 
-## 一句话介绍
+**中文标题**　Luna｜睡前放松与睡眠日志
 
-Luna 是一款本地优先的睡前放松与睡眠反思 PWA，将环境音混音、呼吸练习、睡眠日志和个人趋势放在同一条使用路径中。
+**一句话**　混合环境声、设置睡眠定时，用一份轻量日志回顾睡眠质量与专注。
 
-## 约 50 字
+**约 100 字**　Luna 是一款面向学生和希望建立睡前放松习惯的用户的 PWA。它把环境音混音、呼吸练习、睡眠日志和趋势结合在一个应用中。可先以访客身份使用，也可通过邮箱验证码登录，把记录同步到手机和电脑。我负责产品规划、交互评审与交付验收，使用 Codex 辅助开发、测试和排查。
 
-我负责 Luna 的产品规划、体验迭代和验收。用户可以混合环境音、跟随呼吸练习、填写睡眠日志，并在个人趋势中回顾记录。
+**English title**　Luna | Wind-down audio and sleep journaling
 
-## 约 100 字
+**One line**　Mix ambient sounds, set a sleep timer and revisit your sleep quality and focus in a lightweight journal.
 
-我从学生和普通用户的睡前场景出发，规划了 Luna 的放松与自我反思流程。用户从天气首页进入呼吸练习或多轨混音，结束后可记录睡眠质量与专注情况，并在趋势页回顾。我负责需求、优先级、交互反馈和验收，使用 Codex 辅助实现、测试及问题排查。
+**Portfolio summary**　Luna is an installable web app for students and anyone building a wind-down routine. It combines ambient mixing, guided breathing, sleep journaling and personal trends. Guests can start with local data, and email-code sign-in enables sync across desktop and phone. I owned product planning, interaction reviews and release acceptance, with Codex assistance for implementation, testing and troubleshooting.
 
-## 约 300 字
+## 作品集长文案
 
-Luna 是面向学生及普通用户的本地优先型 Web App。项目从一个轻量的睡前场景出发。我将产品拆成三个可独立使用、又能自然衔接的步骤：从首页选一项放松活动，在呼吸练习中搭配环境音，随后用简短日志记录体验，并在趋势页回顾。为了减少开始和继续使用的成本，我将天气、城市背景和最近混音放在首页，把播放器保留在各个页面，并提供可选定时淡出。
+睡前使用 Luna 时，可以从推荐混音或呼吸引导直接开始。用户能组合最多四轨环境声，单独调节音量，并通过跨页播放器启动睡眠定时淡出。日志支持补记与编辑，趋势将睡眠质量和专注分开呈现。访客记录保留在本机，有跨设备使用需求时可以用邮箱验证码登录。正式 Demo 提供 14 天合成记录，便于先体验产品流程。
 
-我负责产品构思、需求分析、优先级、交互评审与功能验收，也跟进本地数据、云同步、隐私和 PWA 离线使用的边界。验收涵盖移动端、多语言、离线回访与账号管理。实现中使用 Codex 辅助开发、编写测试与排查问题，由我把控需求和最终交付。项目交付包括可安装的 Web App、版本化文档、自动化测试、产品案例及演示素材。
-
-## 项目亮点
-
-- 把呼吸练习、多轨环境音、简单记录和个人趋势连接成睡前使用流程。
-- 播放器跨页面可用，支持独立轨道音量、保存混音和定时淡出。
-- 本地访客模式和可选跨设备同步并存，支持备份、恢复与自主账号删除。
-- 八种界面语言，适配手机布局，支持离线重访和按需录音缓存。
-
-## 技术栈与个人职责
-
-- React、TypeScript、Vite、Dexie / IndexedDB、Dexie Cloud、Web Audio API、Recharts、Service Worker、Vitest、Playwright。
-- 产品定位、需求分析、功能规划、优先级、交互反馈、功能验收、问题排查、版本及发布文档管理。Codex 协助代码实现、测试和技术排查。
-
-## 中文简历
-
-**Luna｜个人产品项目，产品负责人**
-
-- 规划面向睡前放松与睡眠反思的 Web App，串联呼吸引导、环境音混音、日志和可视化趋势，定义核心流程与验收标准。
-- 推进移动端、多语言、离线体验和数据隐私迭代，负责交互评审、功能验收与版本文档，协同 Codex 完成代码实现和测试。
+我负责产品定位、功能取舍、交互评审、版本推进与人工验收，并用 Codex 辅助实现、测试和问题排查。2.9.2 独立账号版已上线 Cloudflare Pages Production。Vitest 159/159、Playwright 76/76、正式站实机 6/6，覆盖真实邮箱验证码、电脑与手机双向同步、刷新、退出后重登和账号删除。 [验收记录](../RELEASE_VALIDATION.md)
 
 ## English résumé
 
-**Luna | Product Owner, Personal PWA**
+**Luna | Product Lead, Personal PWA**
 
-- Defined the concept, feature priorities and acceptance criteria for a local-first wind-down app combining guided breathing, multitrack ambient audio, journaling and personal trends.
-- Led interaction reviews and release acceptance for mobile, multilingual, offline and privacy workflows. Used Codex to assist implementation, testing and troubleshooting.
+- Defined the priorities and acceptance criteria for a local-first wind-down PWA with multitrack ambient audio, guided breathing, a sleep journal and personal trends.
+- Led interaction reviews and release acceptance for the standalone account-enabled demo, using Codex to assist with implementation, tests and troubleshooting.
+- Delivered 2.9.2 to Cloudflare Pages. Release evidence includes 159/159 Vitest tests, 76/76 Playwright tests and 6/6 live manual checks covering real email OTP, bidirectional sync, persistence, re-login and deletion.
 
-## 产品经理岗位
+## 面试介绍
 
-从睡前使用场景推导产品路径和优先级，拆解首次体验、日常回访、空间隔离与账号退出等流程。以可观察的验收条件连接交互、功能与技术实现，推进 Luna 从核心体验迭代到 PWA、可选云同步和自主删除账号。
+**约 1 分钟。** Luna 是我负责的个人产品项目。用户可以在睡前开启环境音或呼吸练习，需要时记下睡眠质量与专注感受，再回顾自己的趋势。我把访客使用和账号同步做成两个入口，让第一次体验尽量简单，也让需要换设备的人能续上记录。我负责需求、取舍、交互评审和验收。实现过程中我用 Codex 协助开发和测试。正式版上线后，我用电脑与手机验证了真实邮箱 OTP、双向同步、刷新、重登和删除，人工验收 6/6。
 
-## 产品运营岗位
+**约 3 分钟。** 先讲目标场景和优先级（45 秒），再操作混音、定时与日志（45 秒）。用同步和环境隔离说明遇到的问题和验证方法（45 秒），最后交代个人职责、AI 辅助范围以及后续可做的首次使用验证（45 秒）。
 
-围绕首次体验与日常回访组织 Luna 的使用路径和展示材料。用内置演示样本展示从首次进入、体验放松、填写日志到查看趋势的完整流程。维护版本说明、测试证据、真实截图和中英文演示文案，使功能变化、数据边界及使用方法可清楚传达。
+## 截图与验收证据
 
-## 面试开场｜约 1 分钟
+截图来自实际产品界面。新增四张桌面图和两张 Android 实拍图，分别展示声音探索、账号入口与手机体验。现有首页、混音器、日志和趋势图可继续用于展示。
 
-Luna 是我做的个人产品项目，面向希望建立睡前放松习惯的学生和普通用户。我把体验设计成三个动作：打开一种环境音或呼吸练习，做一次轻量的状态记录，再回顾自己的睡眠质量和专注趋势。用户可以先用访客模式，本机保存，也能选择登录同步。我的工作主要是确定产品方向、拆解需求、评审交互和做最终验收。比如，我把「切页后声音继续」「离线重开还能看到记录」写进验收条件。开发过程中，我用 Codex 协助实现、测试和排查。
+| 画面 | 分辨率 | 展示说明 |
+| --- | --- | --- |
+| [桌面首页](assets/01-home-desktop.png) · [呼吸练习](assets/03-relax.png) | 各 1440 × 960 | 产品定位、主导航及呼吸练习。 |
+| [声音页上的混音器](assets/04-sound-mixer.png) | 1440 × 960 | 两条音轨及独立音量。背景声音库被弹层覆盖。 |
+| [睡眠日志](assets/05-journal.png) · [洞察](assets/06-insights.png) | 各 1440 × 960 | 合成日志、历史列表和两条趋势序列。 |
+| [设置](assets/07-settings.png) | 1440 × 960 | 账号与云同步入口及其他偏好。 |
+| [原有手机首页](assets/02-home-mobile.png) · [应用内 PWA 安装指引](assets/08-pwa-mobile.png) | 各 393 × 852 | 窄屏布局、底部导航与文内安装指引。 |
+| [声音探索上半部分](assets/sound-exploration-desktop-top.png) · [声音库下半部分](assets/sound-exploration-desktop-library.png) | 各 2048 × 1024 | 精选混音、搜索与分类筛选，以及试听、收藏与添加音轨。 |
+| [欢迎页与登录入口](assets/account-login-welcome-desktop.png) · [邮箱 OTP 空表单](assets/account-email-otp-desktop.png) | 各 2048 × 1024 | 访客、样例及账号入口，以及发送验证码前的邮箱表单。 |
+| [Android PWA 安装提示](assets/pwa-install-prompt-mobile.jpg) · [Android 浏览器首页](assets/mobile-homepage-browser-view.jpg) | 各 942 × 2048 | 浏览器安装提示与手机首页的响应式布局。 |
 
-## 面试介绍｜约 3 分钟
-
-**0:00–0:45 场景与取舍。** Luna 从睡前需要一个轻量入口的场景出发。我优先规划首页、呼吸和环境音，把日志作为可选的后续动作。这样想放松的人可以直接开始，想记录的人可以在同一个应用里回顾自己的体验。
-
-**0:45–1:30 核心体验。** 首页会展示可选的天气、城市照片和推荐混音。用户可以做一次无声呼吸，或混合多轨环境音。独立的音量、跨页播放器和定时淡出，让声音可以自然地延续到记录或退出前。日志允许补记，图表把睡眠质量与专注分开，并保留空白日期。
-
-**1:30–2:15 迭代与质量。** 我根据实际功能验收推进多设备布局、离线和账号管理。有些场景的难点在于状态交接，例如试听结束后能否恢复混音、离线写入如何等到重连、确认删除后哪些空间需要清理。我把这些步骤记录成验收条件，再结合单元测试、浏览器测试和人工验收判断可交付性。
-
-**2:15–3:00 角色与复盘。** 我负责需求、优先级、交互反馈、验收与版本推进。Codex 协助实现、测试与技术排查。这个项目让我更重视状态交接和数据边界，尤其要把它们写成可复查的验收证据。我可以用真实界面和 Demo 数据演示一轮放松、记录和回顾。
+屏幕截图记录声音页、访客与账号入口、Android 安装提示及手机浏览器布局。正式站既有人工验收记录了电脑新增日志后手机读取、手机新增日志后电脑读取、刷新与重登后数据保留，以及邮箱 OTP 和账号删除。项目方另确认账号数据隔离和手机 PWA 安装通过。 [正式站验收](../DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md#正式站实机验收)

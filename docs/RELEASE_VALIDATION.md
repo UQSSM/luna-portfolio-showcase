@@ -14,10 +14,10 @@
 
 本机默认 Node.js 26.14.0 下 Vitest 的浏览器存储相关测试失败。使用项目固定的 Node.js 24.22.3 复验全部通过。CI 从 `.node-version` 获取同一版本。
 
-## 此前人工验收
+## 人工验收
 
-项目方已验证手机 PWA 安装、真实邮箱验证码登录、登录与退出、手机与电脑双向同步、新建日志跨设备同步、历史日志持久化，以及账号和关联数据删除。本轮沿用既有验收记录。
+项目方已确认手机 PWA 安装和账号之间的数据隔离通过。独立账号版上线后，项目方在正式 HTTPS 实机验收 **6/6**。真实邮箱验证码登录、电脑到手机与手机到电脑的两次日志同步、刷新持久化、退出后重登、账号删除均通过。 [正式站验收](DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md#正式站实机验收)
 
 ## 独立 Demo 验收范围
 
-独立访客构建可展示预置 14 天合成日志与洞察。独立 Dexie Cloud 实例、独立 HTTPS 站点和真实邮箱的 Demo 环境验收待完成。 [最终报告](FINAL_RELEASE_REPORT.md) · [部署指南](USER_AND_DEPLOYMENT_GUIDE.md#deploy)
+Cloudflare Pages Production 已部署独立账号版，账号同步使用独立 Dexie Cloud 实例。用户可在正式站直接体验 14 天合成日志与洞察。CI 保留无云账号的访客构建验证。 [正式 Demo](https://luna-portfolio-demo.pages.dev/) · [部署记录](DEMO_CLOUD_PRODUCTION_DEPLOYMENT.md) · [部署指南](USER_AND_DEPLOYMENT_GUIDE.md#deploy)
